@@ -2,7 +2,7 @@
   {
     "id": "fedex-outage-dec-1-2026-links-c",
     "icon": "fa fa-bullhorn",
-    "message": "We've been informed that the FedEx API is recovering. You may still see slight delays in data while FedEx systems catch up, and we're continuing to monitor.",
+    "message": "We've been informed that the FedEx system will have a scheduled outage on December 7, at 8:00 PM EST, for approximately one hour. Data may be delayed/unavailable during this time",
     "timeInSeconds": 0,
     "display_option_tags": "fedex",
     "account_buids": "",
